@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100f12">
+  <meta name="description" content="The Forgotten Scrolls — an interactive documentary exploring ancient manuscripts, lost libraries, civilizations and historical discoveries.">
+  <title>The Forgotten Scrolls — The Knowledge Frontier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=EB+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/chapters.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="reading-line" id="readingLine"></div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#home">
+      <span class="wordmark-symbol">✦</span>
+      <span>THE FORGOTTEN SCROLLS<small>THE KNOWLEDGE FRONTIER</small></span>
+    </a>
+
+    <button class="icon-button mobile-menu-button" id="menuButton" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navigation" id="navigation">
+      <a href="#library">Library</a>
+      <a href="#collections">Collections</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="icon-button" id="savedButton" title="Saved chapters">♧ <span id="savedCount">0</span></button>
+      <button class="icon-button" id="themeButton" title="Toggle reading appearance">◐</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="overline"><span></span> AN ARCHIVE OF HUMAN MEMORY</div>
+        <p class="hero-index">DIGITAL DOCUMENTARY · COLLECTION 001</p>
+        <h1>THE<br><em>FORGOTTEN</em><br>SCROLLS</h1>
+        <p class="hero-description">
+          Enter the world of ancient manuscripts, lost libraries, forgotten
+          civilisations and extraordinary ideas that shaped human history.
+        </p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#library">ENTER THE ARCHIVE <span>↗</span></a>
+          <a class="button button-ghost" href="#collections">EXPLORE COLLECTIONS</a>
+        </div>
+        <div class="hero-footnote">HISTORY · ARCHAEOLOGY · MANUSCRIPTS · IDEAS</div>
+      </div>
+      <div class="hero-side-note">THE PAST IS NEVER COMPLETELY SILENT</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-label">THE PURPOSE OF THIS ARCHIVE <span>001 — 006</span></div>
+      <div class="intro-grid">
+        <div>
+          <h2>Some histories were preserved.<br><em>Others nearly disappeared.</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p>
+            Long before the modern world, people recorded their understanding
+            of the universe, their gods, their rulers, their discoveries and
+            their fears. They wrote on clay, papyrus, parchment, stone and
+            other materials that time could destroy.
+          </p>
+          <p>
+            This archive investigates the surviving evidence. It explores
+            ancient writings in their historical settings, the communities
+            that preserved them and the discoveries that changed how
+            researchers understand the past.
+          </p>
+          <p class="small-note">
+            Our guiding principle: distinguish surviving evidence, scholarly
+            interpretation, religious tradition and speculation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="collections section-wrap" id="collections">
+      <div class="section-label">SIX HISTORICAL WORLDS <span>THE COLLECTIONS</span></div>
+      <div class="section-heading">
+        <h2>Choose a doorway.</h2>
+        <p>Each collection has its own atmosphere, subjects and research journey.</p>
+      </div>
+
+      <div class="collection-grid">
+        <button class="collection-card theme-ancient" data-collection="ancient">
+          <span class="collection-number">I</span>
+          <span class="collection-icon">𓂀</span>
+          <span class="collection-name">THE ANCIENT WORLD</span>
+          <span class="collection-desc">Writing, civilisations, libraries and the birth of recorded history.</span>
+          <span class="collection-open">EXPLORE COLLECTION ↗</span>
+        </button>
+        <button class="collection-card theme-enoch" data-collection="enoch">
+          <span class="collection-number">II</span>
+          <span class="collection-icon">✧</span>
+          <span class="collection-name">THE ENOCH ARCHIVE</span>
+          <span class="collection-desc">Ancient apocalyptic literature, visions, heavenly journeys and manuscripts.</span>
+          <span class="collection-open">EXPLORE COLLECTION ↗</span>
+        </button>
+        <button class="collection-card theme-deadsea" data-collection="deadsea">
+          <span class="collection-number">III</span>
+          <span class="collection-icon">⌁</span>
+          <span class="collection-name">THE DEAD SEA SCROLLS</span>
+          <span class="collection-desc">Qumran, ancient Jewish texts and the manuscripts found in desert caves.</span>
+          <span class="collection-open">EXPLORE COLLECTION ↗</span>
+        </button>
+        <button class="collection-card theme-nagham" data-collection="nagham">
+          <span class="collection-number">IV</span>
+          <span class="collection-icon">◈</span>
+          <span class="collection-name">NAG HAMMADI</span>
+          <span class="collection-desc">Coptic codices and the diversity of early Christian-era writings.</span>
+          <span class="collection-open">EXPLORE COLLECTION ↗</span>
+        </button>
+        <button class="collection-card theme-ethiopia" data-collection="ethiopia">
+          <span class="collection-number">V</span>
+          <span class="collection-icon">✥</span>
+          <span class="collection-name">ETHIOPIAN MANUSCRIPTS</span>
+          <span class="collection-desc">Ge'ez literature, manuscript culture and the preservation of 1 Enoch.</span>
+          <span class="collection-open">EXPLORE COLLECTION ↗</span>
+        </button>
+        <button class="collection-card theme-questions" data-collection="questions">
+          <span class="collection-number">VI</span>
+          <span class="collection-icon">∞</span>
+          <span class="collection-name">THE GREAT QUESTIONS</span>
+          <span class="collection-desc">Lost libraries, historical debates, archaeology and unanswered questions.</span>
+          <span class="collection-open">EXPLORE COLLECTION ↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="library section-wrap" id="library">
+      <div class="section-label">THE RESEARCH LIBRARY <span>35 CHAPTERS · FIRST EDITION</span></div>
+      <div class="library-heading">
+        <div>
+          <h2>The archive, <em>chapter by chapter.</em></h2>
+          <p>Search the catalogue or filter it by historical collection.</p>
+        </div>
+        <div class="library-stats">
+          <strong id="chapterTotal">35</strong>
+          <span>CATALOGUED CHAPTERS</span>
+        </div>
+      </div>
+
+      <div class="library-controls">
+        <label class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Search manuscripts, people, places or subjects...">
+          <kbd>/</kbd>
+        </label>
+        <select id="collectionFilter" aria-label="Filter by collection">
+          <option value="all">All collections</option>
+          <option value="ancient">The Ancient World</option>
+          <option value="enoch">The Enoch Archive</option>
+          <option value="deadsea">Dead Sea Scrolls</option>
+          <option value="nagham">Nag Hammadi</option>
+          <option value="ethiopia">Ethiopian Manuscripts</option>
+          <option value="questions">The Great Questions</option>
+        </select>
+      </div>
+
+      <div class="result-line"><span id="resultCount">35 chapters</span><span>SELECT A CHAPTER TO READ</span></div>
+      <div class="chapter-grid" id="chapterGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No chapters match that search. Try another term.</p>
+    </section>
+
+    <section class="timeline-section section-wrap" id="timeline">
+      <div class="section-label">A JOURNEY THROUGH TIME <span>CHRONOLOGY</span></div>
+      <div class="section-heading">
+        <h2>History leaves traces.</h2>
+        <p>A starting chronology. Dates are approximate where the evidence does not permit precision.</p>
+      </div>
+      <div class="timeline" id="timelineItems"></div>
+    </section>
+
+    <section class="gallery-section section-wrap" id="gallery">
+      <div class="section-label">OBJECTS OF MEMORY <span>VISUAL ARCHIVE</span></div>
+      <div class="section-heading">
+        <h2>The material past.</h2>
+        <p>Explore the materials, environments and objects connected with the history of writing.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-large">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&q=85" alt="Old books in a library">
+          <figcaption><span>01 / COLLECTIONS</span>Libraries and the preservation of knowledge</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=85" alt="A person writing">
+          <figcaption><span>02 / MATERIAL CULTURE</span>The act of writing</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=85" alt="Library shelves">
+          <figcaption><span>03 / MEMORY</span>Libraries through time</figcaption>
+        </figure>
+      </div>
+      <p class="image-disclaimer">Illustrative photography. Images are not presented as authenticated photographs of the named ancient artefacts.</p>
+    </section>
+
+    <section class="research-section section-wrap" id="sources">
+      <div class="section-label">FOLLOW THE EVIDENCE <span>RESEARCH DESK</span></div>
+      <div class="section-heading">
+        <h2>Go beyond the archive.</h2>
+        <p>Explore institutional collections and reference resources. Always check the original catalogue or publication for detailed claims.</p>
+      </div>
+      <div class="source-grid">
+        <a href="https://www.deadseascrolls.org.il/" target="_blank" rel="noopener"><span>01</span><strong>Dead Sea Scrolls Digital Library</strong><small>Israel Antiquities Authority ↗</small></a>
+        <a href="https://www.imj.org.il/en/wings/shrine-book" target="_blank" rel="noopener"><span>02</span><strong>Shrine of the Book</strong><small>Israel Museum ↗</small></a>
+        <a href="https://www.bl.uk/" target="_blank" rel="noopener"><span>03</span><strong>British Library</strong><small>Manuscripts and collections ↗</small></a>
+        <a href="https://www.loc.gov/" target="_blank" rel="noopener"><span>04</span><strong>Library of Congress</strong><small>Research collections ↗</small></a>
+        <a href="https://www.metmuseum.org/" target="_blank" rel="noopener"><span>05</span><strong>The Metropolitan Museum of Art</strong><small>Art and ancient objects ↗</small></a>
+        <a href="https://www.britannica.com/" target="_blank" rel="noopener"><span>06</span><strong>Encyclopaedia Britannica</strong><small>Historical reference ↗</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="wordmark" href="#home">✦ THE FORGOTTEN SCROLLS</a>
+    <p>THE KNOWLEDGE FRONTIER · COLLECTION 001</p>
+    <p class="footer-note">An independent educational project. Historical interpretations are subject to revision as evidence and scholarship develop.</p>
+    <a href="#home" class="back-top">RETURN TO THE BEGINNING ↑</a>
+  </footer>
+
+  <div class="reader-overlay" id="readerOverlay" aria-hidden="true">
+    <aside class="reader-sidebar">
+      <button class="reader-close" id="closeReader">← BACK TO ARCHIVE</button>
+      <div class="reader-brand">THE FORGOTTEN SCROLLS</div>
+      <div class="reader-progress-label">YOUR READING PROGRESS</div>
+      <div class="reader-progress-track"><span id="readerProgress"></span></div>
+      <div class="reader-chapter-list" id="readerChapterList"></div>
+    </aside>
+    <article class="reader-main">
+      <div class="reader-topline"><span id="readerCollection"></span><span id="readerNumber"></span></div>
+      <div class="reader-content" id="readerContent"></div>
+      <div class="reader-bottom">
+        <button class="button button-ghost" id="previousChapter">← PREVIOUS</button>
+        <button class="button button-primary" id="nextChapter">NEXT CHAPTER →</button>
+      </div>
+    </article>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
